@@ -1,4 +1,4 @@
-# Meeting app
+# Dating app
 
 A dating app prototype: browse profiles, match, chat and meet in a bar.
 
