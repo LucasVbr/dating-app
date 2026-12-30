@@ -1,6 +1,6 @@
 # Meeting app
 
-A dating app prototype: find people nearby who share your passions, match, chat and meet in a bar.
+A dating app prototype: browse profiles, match, chat and meet in a bar.
 
 > Archived student project, made by a team of three for a web development course in 2023.
 
@@ -9,8 +9,8 @@ A dating app prototype: find people nearby who share your passions, match, chat 
 ## Features
 
 - Sign up and log in, with a profile, photos and passions
-- Suggestions based on distance, age and preferences, to like or dislike
-- Notifications for likes, matches and messages
+- Suggestions based on gender and age preferences, to like or dislike
+- Notification when two people match
 - Live chat between matches
 - Map of matches and bars, to invite someone for a drink
 - Statistics and admin pages
