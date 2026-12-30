@@ -28,8 +28,8 @@ A dating app prototype: browse profiles, match, chat and meet in a bar.
 Requires Node.js and a MongoDB database running as a [replica set](https://www.prisma.io/docs/orm/overview/databases/mongodb).
 
 ```sh
-git clone https://github.com/LucasVbr/meeting-app.git
-cd meeting-app
+git clone https://github.com/LucasVbr/dating-app.git
+cd dating-app
 npm install
 cp .env.example .env   # then set the database address and a secret
 npx prisma db push
